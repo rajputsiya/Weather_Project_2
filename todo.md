@@ -5,9 +5,8 @@
 - should show rain, or snow in these type of season or any other season should show its animation like high wind show trees animations and dust animation
 
 ## v2
-- send daily weather forcast along with next 3 days forcast 
-    on email 
+- create our own server deploy on render with docker
 
 ## v3
-- send on whatsapp also 
-
+- send daily weather forcast along with next 3 days forcast 
+    on email 
